@@ -1,0 +1,17 @@
+* SMCJ17AQ Unidirectional Automotive TVS Diode
+* 1500W, VRWM=17V, VBR=19.9V(nom), VC=27.6V @ 54.4A
+* Fixed Pin Mapping: Anode = Pin 2 (GND), Cathode = Pin 1 (14.4V Line)
+.SUBCKT SMCJ17AQ 2 1
+D1 2 1 D_SMCJ17AQ
+.MODEL D_SMCJ17AQ D (
++ IS=1e-11
++ N=1
++ RS=0.141
++ BV=19.9
++ IBV=1m
++ CJO=3000p
++ EG=1.11
++ M=0.33
++ VJ=0.75
++ )
+.ENDS SMCJ17AQ

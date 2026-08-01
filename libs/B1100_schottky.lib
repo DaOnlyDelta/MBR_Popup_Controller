@@ -1,0 +1,16 @@
+* Diodes Inc. B1100 Schottky Diode Subcircuit
+* Suitable for 12V/14.4V Automotive Input Protection
+* Fixed Pin Mapping: Anode = Pin 2, Cathode = Pin 1
+.SUBCKT SCHOTTKY_IN 2 1
+D1 2 1 DI_B1100
+.MODEL DI_B1100 D ( 
++ IS=89.3u 
++ RS=42.2m 
++ BV=100 
++ IBV=500n
++ CJO=66.3p 
++ M=0.333 
++ N=2.45 
++ TT=7.20n 
++ )
+.ENDS SCHOTTKY_IN
