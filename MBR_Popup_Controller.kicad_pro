@@ -526,6 +526,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -573,18 +574,24 @@
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
           "show": true
         },
         {
@@ -597,7 +604,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -627,6 +634,18 @@
           "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Library",
+          "name": "Sim.Library",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Name",
+          "name": "Sim.Name",
           "show": false
         }
       ],
@@ -686,7 +705,7 @@
         "uuid": "ba6270c0-6cb0-4532-98ce-e45d62c855fe"
       }
     ],
-    "used_designators": "J1-4,#GND1-4,R1-8,V1,Q1-3,D1-3,C1-8,U1-3,SW1-2,L1-2,L1_resistance_simulation1,I1,#PWR1,F1,RV1",
+    "used_designators": "J1-5,#GND1-26,R1-30,V1,Q1-4,D1-13,C1-8,C10-12,U1-9,SW1-3,L1-2,L1_resistance_simulation1,I1,#PWR1-55,F1,RV1,P1",
     "variants": []
   },
   "sheets": [

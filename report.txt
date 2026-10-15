@@ -1,0 +1,215 @@
+Info: Processing symbol 'C1:'.
+Info: Processing symbol 'L1R1:'.
+Info: Processing symbol 'C4:'.
+Info: Processing symbol 'RESR1:'.
+Info: Processing symbol 'C8:'.
+Info: Processing symbol 'L2R1:'.
+Info: Processing symbol 'C9:'.
+Info: Processing symbol 'U2:RF_Module:ESP32-C3-WROOM-02'.
+Info: Processing symbol 'COUT1:'.
+Info: Processing symbol 'L744778910:'.
+Info: Processing symbol 'D1:Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal'.
+Info: Processing symbol 'R1:'.
+Info: Processing symbol 'Q2:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'RRT1:'.
+Info: Processing symbol 'R2:'.
+Info: Processing symbol 'F1:'.
+Info: Processing symbol 'V1:'.
+Info: Processing symbol 'J1:'.
+Info: Processing symbol 'R7:'.
+Info: Processing symbol 'J2:'.
+Info: Processing symbol 'Q3:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'J3:'.
+Info: Processing symbol 'SW2:'.
+Info: Processing symbol 'J4:'.
+Info: Processing symbol 'D3:Diode_THT:D_DO-201AE_P15.24mm_Horizontal'.
+Info: Processing symbol 'R8:'.
+Info: Processing symbol 'L7447789122:'.
+Info: Processing symbol 'U3:Package_SON:Texas_S-PVSON-N10_ThermalVias'.
+Connected U3 pin 11 to 0.
+Add net Net-(U3-RT).
+Connected U3 pin 5 to Net-(U3-RT).
+Connected U3 pin 11 to 0.
+Connected U3 pin 1 to Net-(U3-SW).
+Added D1 (footprint 'Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal').
+Changed REF** reference designator to D1.
+Changed D1 value from D_DO-41_SOD81_P10.16mm_Horizontal to 1N4007.
+Updated D1 symbol association from  to /7dbb5dff-3e80-4e09-b51b-40277bd90f43.
+Updated D1 fields.
+Updated D1 sheetname to '/'.
+Updated D1 sheetfile to 'MBR_Popup_Controller.kicad_sch'.
+Updated D1 footprint filters to 'D*DO?41*'.
+Add net raw.
+Connected D1 pin 2 to raw.
+Add net diode.
+Connected D1 pin 1 to diode.
+Updated D1 unit metadata.
+Added D3 (footprint 'Diode_THT:D_DO-201AE_P15.24mm_Horizontal').
+Changed REF** reference designator to D3.
+Changed D3 value from D_DO-201AE_P15.24mm_Horizontal to 1N62xxA.
+Updated D3 symbol association from  to /560c9c0a-1095-490e-a9a8-acde3823072e.
+Updated D3 fields.
+Updated D3 sheetname to '/'.
+Updated D3 sheetfile to 'MBR_Popup_Controller.kicad_sch'.
+Updated D3 footprint filters to 'D?DO?201AE*'.
+Connected D3 pin 1 to raw.
+Add net 0.
+Connected D3 pin 2 to 0.
+Updated D3 unit metadata.
+Connected U3 pin 11 to 0.
+Connected U3 pin 11 to 0.
+Connected U3 pin 2 to raw_filtered.
+Connected U3 pin 11 to 0.
+Connected U3 pin 7 to raw_filtered.
+Connected U3 pin 11 to 0.
+Connected U3 pin 4 to Net-(U3-SS).
+Connected U3 pin 11 to 0.
+Connected U3 pin 11 to 0.
+Added Q2 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Changed REF** reference designator to Q2.
+Changed Q2 value from SOT-23 to SS8050.
+Updated Q2 symbol association from  to /c67b0403-912b-46e4-aea0-765b8fac893a.
+Updated Q2 fields.
+Updated Q2 sheetname to '/'.
+Updated Q2 sheetfile to 'MBR_Popup_Controller.kicad_sch'.
+Updated Q2 footprint filters to 'SOT?23*'.
+Add net Net-(Q2-B).
+Connected Q2 pin 1 to Net-(Q2-B).
+Add net IO0.
+Connected Q2 pin 3 to IO0.
+Add net DTR.
+Connected Q2 pin 2 to DTR.
+Updated Q2 unit metadata.
+Added Q3 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Changed REF** reference designator to Q3.
+Changed Q3 value from SOT-23 to SS8050.
+Updated Q3 symbol association from  to /db13c249-6bd4-4c16-a73d-f82c80ef7155.
+Updated Q3 fields.
+Updated Q3 sheetname to '/'.
+Updated Q3 sheetfile to 'MBR_Popup_Controller.kicad_sch'.
+Updated Q3 footprint filters to 'SOT?23*'.
+Add net Net-(Q3-B).
+Connected Q3 pin 1 to Net-(Q3-B).
+Add net RTS.
+Connected Q3 pin 2 to RTS.
+Add net CHIP_PU.
+Connected Q3 pin 3 to CHIP_PU.
+Updated Q3 unit metadata.
+Connected U3 pin 5 to Net-(U3-RT).
+Connected U3 pin 8 to 3V3.
+Connected U3 pin 11 to 0.
+Connected U3 pin 11 to 0.
+Updated U3 unit metadata.
+Added U2 (footprint 'RF_Module:ESP32-C3-WROOM-02').
+Changed REF** reference designator to U2.
+Updated U2 symbol association from  to /29ce0817-de54-4c31-b77f-074c0661cc67.
+Updated U2 fields.
+Updated U2 sheetname to '/'.
+Updated U2 sheetfile to 'MBR_Popup_Controller.kicad_sch'.
+Updated U2 footprint filters to 'ESP32?C3*WROOM?02*'.
+Add net 3V3.
+Connected U2 pin 1 to 3V3.
+Connected U2 pin 19 to 0.
+Add net unconnected-(U2-IO8-Pad7).
+Connected U2 pin 7 to unconnected-(U2-IO8-Pad7).
+Connected U2 pin 19 to 0.
+Connected U2 pin 18 to IO0.
+Add net unconnected-(U2-IO3-Pad15).
+Connected U2 pin 15 to unconnected-(U2-IO3-Pad15).
+Add net unconnected-(U2-IO19-Pad14).
+Connected U2 pin 14 to unconnected-(U2-IO19-Pad14).
+Add net Net-(J4-Pin_2).
+Connected U2 pin 4 to Net-(J4-Pin_2).
+Connected U2 pin 19 to 0.
+Connected U2 pin 19 to 0.
+Add net Net-(U2-IO2).
+Connected U2 pin 16 to Net-(U2-IO2).
+Connected U2 pin 19 to 0.
+Connected U2 pin 19 to 0.
+Connected U2 pin 19 to 0.
+Add net unconnected-(U2-IO10-Pad10).
+Connected U2 pin 10 to unconnected-(U2-IO10-Pad10).
+Add net unconnected-(U2-IO18-Pad13).
+Connected U2 pin 13 to unconnected-(U2-IO18-Pad13).
+Connected U2 pin 19 to 0.
+Connected U2 pin 19 to 0.
+Connected U2 pin 19 to 0.
+Add net unconnected-(U2-IO1-Pad17).
+Connected U2 pin 17 to unconnected-(U2-IO1-Pad17).
+Add net Net-(J4-Pin_1).
+Connected U2 pin 3 to Net-(J4-Pin_1).
+Connected U2 pin 19 to 0.
+Add net unconnected-(U2-IO9-Pad8).
+Connected U2 pin 8 to unconnected-(U2-IO9-Pad8).
+Connected U2 pin 9 to 0.
+Add net unconnected-(U2-IO6-Pad5).
+Connected U2 pin 5 to unconnected-(U2-IO6-Pad5).
+Add net unconnected-(U2-IO7-Pad6).
+Connected U2 pin 6 to unconnected-(U2-IO7-Pad6).
+Add net TXD.
+Connected U2 pin 12 to TXD.
+Connected U2 pin 2 to CHIP_PU.
+Connected U2 pin 19 to 0.
+Connected U2 pin 19 to 0.
+Add net RXD.
+Connected U2 pin 11 to RXD.
+Updated U2 unit metadata.
+Added U3 (footprint 'Package_SON:Texas_S-PVSON-N10_ThermalVias').
+Changed REF** reference designator to U3.
+Changed U3 value from Texas_S-PVSON-N10_ThermalVias to LM5166Y.
+Updated U3 symbol association from  to /17288f91-7143-47a5-add2-d78c5a86a844.
+Updated U3 fields.
+Updated U3 sheetname to '/'.
+Updated U3 sheetfile to 'MBR_Popup_Controller.kicad_sch'.
+Updated U3 footprint filters to 'Texas*PVSON*N10*'.
+Connected U3 pin 11 to 0.
+Connected U3 pin 11 to 0.
+Connected U3 pin 11 to 0.
+Connected U3 pin 11 to 0.
+Connected U3 pin 8 to 3V3.
+Connected U3 pin 11 to 0.
+Add net unconnected-(U3-PGOOD-Pad6).
+Connected U3 pin 6 to unconnected-(U3-PGOOD-Pad6).
+Add net Net-(U3-SW).
+Connected U3 pin 1 to Net-(U3-SW).
+Connected U3 pin 9 to 0.
+Connected U3 pin 6 to unconnected-(U3-PGOOD-Pad6).
+Add net raw_filtered.
+Connected U3 pin 7 to raw_filtered.
+Connected U3 pin 9 to 0.
+Connected U3 pin 2 to raw_filtered.
+Connected U3 pin 11 to 0.
+Connected U3 pin 11 to 0.
+Connected U3 pin 10 to 0.
+Connected U3 pin 3 to 0.
+Connected U3 pin 11 to 0.
+Connected U3 pin 3 to 0.
+Add net Net-(U3-SS).
+Connected U3 pin 4 to Net-(U3-SS).
+Connected U3 pin 11 to 0.
+Connected U3 pin 10 to 0.
+Error: Cannot add C1 (no footprint assigned).
+Error: Cannot add C4 (no footprint assigned).
+Error: Cannot add C8 (no footprint assigned).
+Error: Cannot add C9 (no footprint assigned).
+Error: Cannot add COUT1 (no footprint assigned).
+Error: Cannot add F1 (no footprint assigned).
+Error: Cannot add J1 (no footprint assigned).
+Error: Cannot add J2 (no footprint assigned).
+Error: Cannot add J3 (no footprint assigned).
+Error: Cannot add J4 (no footprint assigned).
+Error: Cannot add L7447789122 (no footprint assigned).
+Error: Cannot add L1R1 (no footprint assigned).
+Error: Cannot add L2R1 (no footprint assigned).
+Error: Cannot add L744778910 (no footprint assigned).
+Error: Cannot add R1 (no footprint assigned).
+Error: Cannot add R2 (no footprint assigned).
+Error: Cannot add R7 (no footprint assigned).
+Error: Cannot add R8 (no footprint assigned).
+Error: Cannot add RESR1 (no footprint assigned).
+Error: Cannot add SW2 (no footprint assigned).
+Error: Cannot add RRT1 (no footprint assigned).
+Error: Cannot add V1 (no footprint assigned).
+
+
+Info: Total warnings: 0, errors: 22.
